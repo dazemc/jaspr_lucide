@@ -1,3 +1,7 @@
+# 0.69.0
+
+- lucide update: [44bfe3f](https://github.com/lucide-icons/lucide/tree/44bfe3f3ba0ec3667e1d282aa639e9f1c9bfb975)
+ 
 # 0.68.0
 
 - lucide update: [4bf6210](https://github.com/lucide-icons/lucide/tree/4bf621064bed45d114ba31435b85760513830d1c)
