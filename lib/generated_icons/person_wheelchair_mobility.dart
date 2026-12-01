@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Link2 extends jaspr.StatelessComponent {
+class PersonWheelchairMobility extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Link2 extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Link2({
+  PersonWheelchairMobility({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -47,9 +47,14 @@ class Link2 extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M9 17H7A5 5 0 0 1 7 7h2', []),
-        dom.path(d: 'M15 7h2a5 5 0 1 1 0 10h-2', []),
-        dom.line(x1: '8', x2: '16', y1: '12', y2: '12', []),
+        dom.path(d: 'M13.76 17.5a5 5 0 00-6.88-6', []),
+        dom.path(d: 'M18 19v-5.78a1 1 0 00-1.196-.98L13 13', []),
+        dom.path(d: 'M4.24 14.5a5 5 0 006.88 6', []),
+        dom.path(
+          d: 'm5 8 2.527-2.527a1 1 0 011.091-.215l4.802 2a.5.5 0 01.215.753L11.14 11.5',
+          [],
+        ),
+        dom.circle(cx: '16', cy: '4', r: '1', fill: dom.Color.currentColor, []),
       ],
     );
   }

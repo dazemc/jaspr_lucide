@@ -47,14 +47,14 @@ class AppWindowMinus extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M10 4v4', []),
         dom.path(
           d: 'M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7',
           [],
         ),
+        dom.path(d: 'M14 4v4', []),
         dom.path(d: 'M16 17h6', []),
+        dom.path(d: 'M18 4v4', []),
         dom.path(d: 'M22 8H2', []),
-        dom.path(d: 'M6 8V4', []),
       ],
     );
   }

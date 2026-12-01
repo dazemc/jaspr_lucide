@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Link2Off extends jaspr.StatelessComponent {
+class PersonSitting extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Link2Off extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Link2Off({
+  PersonSitting({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -47,10 +47,12 @@ class Link2Off extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M9 17H7A5 5 0 0 1 7 7', []),
-        dom.path(d: 'M15 7h2a5 5 0 0 1 4 8', []),
-        dom.line(x1: '8', x2: '12', y1: '12', y2: '12', []),
-        dom.line(x1: '2', x2: '22', y1: '2', y2: '22', []),
+        dom.path(d: 'M13 18h-2.959a3 3 0 01-2.959-2.507L6 9', []),
+        dom.path(
+          d: 'M17 21v-6a1 1 0 00-1-1h-4.153a1 1 0 01-.986-.836L10 8',
+          [],
+        ),
+        dom.circle(cx: '10', cy: '4', r: '1', fill: dom.Color.currentColor, []),
       ],
     );
   }

@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Bike extends jaspr.StatelessComponent {
+class PersonWalking extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Bike extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Bike({
+  PersonWalking({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -47,10 +47,16 @@ class Bike extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.circle(cx: '18.5', cy: '17.5', r: '3.5', []),
-        dom.circle(cx: '5.5', cy: '17.5', r: '3.5', []),
-        dom.circle(cx: '15', cy: '5', r: '1', []),
-        dom.path(d: 'M12 17.5V14l-3-3 4-3 2 3h2', []),
+        dom.path(
+          d: 'm17 21-1.774-4.119a2 2 0 00-.694-.85l-2.275-1.584a2 2 0 01-.74-2.317L13 8',
+          [],
+        ),
+        dom.path(d: 'm6 21 2.429-1.62a2 2 0 00.788-1.031l.442-1.325', []),
+        dom.path(
+          d: 'm7 12 1.16-2.32a2 2 0 011.046-.962l1.436-.575A2 2 0 0111.385 8h2.174a2 2 0 011.897 1.367l.282.847a2 2 0 001.003 1.156L18 12',
+          [],
+        ),
+        dom.circle(cx: '14', cy: '4', r: '1', fill: dom.Color.currentColor, []),
       ],
     );
   }

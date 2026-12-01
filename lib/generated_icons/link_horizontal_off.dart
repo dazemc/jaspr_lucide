@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class PersonStanding extends jaspr.StatelessComponent {
+class LinkHorizontalOff extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class PersonStanding extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  PersonStanding({
+  LinkHorizontalOff({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -47,10 +47,10 @@ class PersonStanding extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.circle(cx: '12', cy: '5', r: '1', []),
-        dom.path(d: 'm9 20 3-6 3 6', []),
-        dom.path(d: 'm6 8 6 2 6-2', []),
-        dom.path(d: 'M12 10v4', []),
+        dom.path(d: 'M9 17H7A5 5 0 0 1 7 7', []),
+        dom.path(d: 'M15 7h2a5 5 0 0 1 4 8', []),
+        dom.line(x1: '8', x2: '12', y1: '12', y2: '12', []),
+        dom.line(x1: '2', x2: '22', y1: '2', y2: '22', []),
       ],
     );
   }

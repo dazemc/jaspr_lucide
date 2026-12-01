@@ -48,9 +48,9 @@ class AppWindow extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.rect(x: '2', y: '4', width: '20', height: '16', rx: '2', []),
-        dom.path(d: 'M10 4v4', []),
+        dom.path(d: 'M14 4v4', []),
+        dom.path(d: 'M18 4v4', []),
         dom.path(d: 'M2 8h20', []),
-        dom.path(d: 'M6 4v4', []),
       ],
     );
   }

@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Unlink extends jaspr.StatelessComponent {
+class PersonsHoldingHands extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Unlink extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Unlink({
+  PersonsHoldingHands({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -48,17 +48,18 @@ class Unlink extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'm18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71',
+          d: 'm10 21-.578-1.734A26.6 26.6 0 007 14a26.6 26.6 0 00-2.422 5.266L4 21',
           [],
         ),
+        dom.path(d: 'M17 8v6', []),
+        dom.path(d: 'M2 13s2.415-5 5-5 5 5 5 5 2.415-5 5-5 5 5 5 5', []),
         dom.path(
-          d: 'm5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71',
+          d: 'm20 21-.578-1.734A26.6 26.6 0 0017 14a26.6 26.6 0 00-2.422 5.266L14 21',
           [],
         ),
-        dom.line(x1: '8', x2: '8', y1: '2', y2: '5', []),
-        dom.line(x1: '2', x2: '5', y1: '8', y2: '8', []),
-        dom.line(x1: '16', x2: '16', y1: '19', y2: '22', []),
-        dom.line(x1: '19', x2: '22', y1: '16', y2: '16', []),
+        dom.path(d: 'M7 8v6', []),
+        dom.circle(cx: '17', cy: '4', r: '1', fill: dom.Color.currentColor, []),
+        dom.circle(cx: '7', cy: '4', r: '1', fill: dom.Color.currentColor, []),
       ],
     );
   }

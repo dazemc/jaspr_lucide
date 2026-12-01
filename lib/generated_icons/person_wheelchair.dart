@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Unlink2 extends jaspr.StatelessComponent {
+class PersonWheelchair extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Unlink2 extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Unlink2({
+  PersonWheelchair({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -46,7 +46,15 @@ class Unlink2 extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M15 7h2a5 5 0 0 1 0 10h-2m-6 0H7A5 5 0 0 1 7 7h2', [])],
+      [
+        dom.path(d: 'M5 13a5 5 0 008 6', []),
+        dom.path(d: 'M9 11h4', []),
+        dom.path(
+          d: 'M9 8v6a1 1 0 001 1h5.256a1 1 0 01.958.713l1.072 3.574a1 1 0 00.958.713H19',
+          [],
+        ),
+        dom.circle(cx: '9', cy: '4', r: '1', fill: dom.Color.currentColor, []),
+      ],
     );
   }
 }
