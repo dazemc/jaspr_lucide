@@ -46,10 +46,7 @@ class LineDotRightHorizontal extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [
-        dom.path(d: 'M 3 12 L 15 12', []),
-        dom.circle(cx: '18', cy: '12', r: '3', []),
-      ],
+      [dom.path(d: 'M3 12h12', []), dom.circle(cx: '18', cy: '12', r: '3', [])],
     );
   }
 }

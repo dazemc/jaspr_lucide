@@ -52,7 +52,7 @@ class UtensilsCrossed extends jaspr.StatelessComponent {
           [],
         ),
         dom.path(
-          d: 'M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7',
+          d: 'M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7',
           [],
         ),
         dom.path(d: 'm2.1 21.8 6.4-6.3', []),

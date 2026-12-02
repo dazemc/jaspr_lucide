@@ -48,7 +48,7 @@ class LetterQ extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.circle(cx: '12', cy: '12', r: '8', []),
-        dom.path(d: 'M20 20L15 15', []),
+        dom.path(d: 'm20 20-5-5', []),
       ],
     );
   }

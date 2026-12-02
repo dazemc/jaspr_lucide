@@ -47,10 +47,10 @@ class HandGrab extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4', []),
-        dom.path(d: 'M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2', []),
-        dom.path(d: 'M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5', []),
-        dom.path(d: 'M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2', []),
+        dom.path(d: 'M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4', []),
+        dom.path(d: 'M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2', []),
+        dom.path(d: 'M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5', []),
+        dom.path(d: 'M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2', []),
         dom.path(
           d: 'M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0',
           [],

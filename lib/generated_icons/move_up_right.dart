@@ -46,7 +46,7 @@ class MoveUpRight extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M13 5H19V11', []), dom.path(d: 'M19 5L5 19', [])],
+      [dom.path(d: 'M13 5h6v6', []), dom.path(d: 'M19 5 5 19', [])],
     );
   }
 }

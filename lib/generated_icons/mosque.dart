@@ -48,7 +48,7 @@ class Mosque extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12.268 2a2 2 0 003.465 2', []),
-        dom.path(d: 'M14 5 L14 8', []),
+        dom.path(d: 'M14 5v3', []),
         dom.path(d: 'M16 22v-3a2 2 0 00-4 0v3', []),
         dom.path(
           d: 'M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z',

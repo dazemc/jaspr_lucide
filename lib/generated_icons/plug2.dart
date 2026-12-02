@@ -51,7 +51,7 @@ class Plug2 extends jaspr.StatelessComponent {
         dom.path(d: 'M15 2v6', []),
         dom.path(d: 'M12 17v5', []),
         dom.path(d: 'M5 8h14', []),
-        dom.path(d: 'M6 11V8h12v3a6 6 0 1 1-12 0Z', []),
+        dom.path(d: 'M6 11V8h12v3a6 6 0 1 1-12 0', []),
       ],
     );
   }

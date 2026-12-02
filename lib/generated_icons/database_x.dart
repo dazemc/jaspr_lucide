@@ -51,8 +51,8 @@ class DatabaseX extends jaspr.StatelessComponent {
         dom.path(d: 'M19.323 13.744A9 3 0 0 0 21 12', []),
         dom.path(d: 'M21 13.127V5', []),
         dom.path(d: 'm22 17-5 5', []),
-        dom.path(d: 'M3 12A9 3 0 0 0 13.563 14.954', []),
-        dom.path(d: 'M3 5V19A9 3 0 0 0 13 21.981', []),
+        dom.path(d: 'M3 12a9 3 0 0 0 10.563 2.954', []),
+        dom.path(d: 'M3 5v14a9 3 0 0 0 10 2.981', []),
         dom.ellipse(cx: '12', cy: '5', rx: '9', ry: '3', []),
       ],
     );

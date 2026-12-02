@@ -47,7 +47,7 @@ class Battery extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M 22 14 L 22 10', []),
+        dom.path(d: 'M22 14v-4', []),
         dom.rect(x: '2', y: '6', width: '16', height: '12', rx: '2', []),
       ],
     );

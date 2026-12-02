@@ -50,8 +50,8 @@ class DatabaseArrowUp extends jaspr.StatelessComponent {
         dom.path(d: 'M19 22v-6', []),
         dom.path(d: 'M21 12.536V5', []),
         dom.path(d: 'm22 19-3-3-3 3', []),
-        dom.path(d: 'M3 12A9 3 0 0 0 14.457 14.886', []),
-        dom.path(d: 'M3 5V19A9 3 0 0 0 13.318 21.968', []),
+        dom.path(d: 'M3 12a9 3 0 0 0 11.457 2.886', []),
+        dom.path(d: 'M3 5v14a9 3 0 0 0 10.318 2.968', []),
         dom.ellipse(cx: '12', cy: '5', rx: '9', ry: '3', []),
       ],
     );

@@ -906,6 +906,7 @@ export 'generated_icons/bell_dot.dart';
 export 'generated_icons/letter_b.dart';
 export 'generated_icons/link_horizontal.dart';
 export 'generated_icons/square_dashed_bottom_code.dart';
+export 'generated_icons/search_sparkles.dart';
 export 'generated_icons/file_type_corner.dart';
 export 'generated_icons/plus.dart';
 export 'generated_icons/square_text_align_top_left.dart';

@@ -46,7 +46,7 @@ class MoveDownLeft extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M11 19H5V13', []), dom.path(d: 'M19 5L5 19', [])],
+      [dom.path(d: 'M11 19H5v-6', []), dom.path(d: 'M19 5 5 19', [])],
     );
   }
 }

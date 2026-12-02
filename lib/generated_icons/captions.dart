@@ -56,7 +56,7 @@ class Captions extends jaspr.StatelessComponent {
           ry: '2',
           [],
         ),
-        dom.path(d: 'M7 15h4M15 15h2M7 11h2M13 11h4', []),
+        dom.path(d: 'M7 15h4m4 0h2M7 11h2m4 0h4', []),
       ],
     );
   }

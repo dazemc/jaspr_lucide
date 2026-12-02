@@ -53,8 +53,8 @@ class Flower2 extends jaspr.StatelessComponent {
         ),
         dom.circle(cx: '12', cy: '8', r: '2', []),
         dom.path(d: 'M12 10v12', []),
-        dom.path(d: 'M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z', []),
-        dom.path(d: 'M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z', []),
+        dom.path(d: 'M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5', []),
+        dom.path(d: 'M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5', []),
       ],
     );
   }

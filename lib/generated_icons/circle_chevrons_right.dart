@@ -47,8 +47,8 @@ class CircleChevronsRight extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M14 15L17 12L14 9', []),
-        dom.path(d: 'M8 15L11 12L8 9', []),
+        dom.path(d: 'm14 15 3-3-3-3', []),
+        dom.path(d: 'm8 15 3-3-3-3', []),
         dom.circle(cx: '12', cy: '12', r: '10', []),
       ],
     );

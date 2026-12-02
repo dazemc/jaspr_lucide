@@ -47,8 +47,8 @@ class SquareChevronsDown extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M9 14L12 17L15 14', []),
-        dom.path(d: 'M9 8L12 11L15 8', []),
+        dom.path(d: 'm9 14 3 3 3-3', []),
+        dom.path(d: 'm9 8 3 3 3-3', []),
         dom.rect(x: '3', y: '3', width: '18', height: '18', rx: '2', []),
       ],
     );

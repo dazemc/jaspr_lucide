@@ -49,8 +49,8 @@ class DatabaseMinus extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M21 15V5', []),
         dom.path(d: 'M22 19h-6', []),
-        dom.path(d: 'M3 12A9 3 0 0 0 21 12', []),
-        dom.path(d: 'M3 5V19A9 3 0 0 0 13.318 21.968', []),
+        dom.path(d: 'M3 12a9 3 0 0 0 18 0', []),
+        dom.path(d: 'M3 5v14a9 3 0 0 0 10.318 2.968', []),
         dom.ellipse(cx: '12', cy: '5', rx: '9', ry: '3', []),
       ],
     );

@@ -48,7 +48,7 @@ class LetterH extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M18 20V4', []),
-        dom.path(d: 'M6 12H18', []),
+        dom.path(d: 'M6 12h12', []),
         dom.path(d: 'M6 20V4', []),
       ],
     );

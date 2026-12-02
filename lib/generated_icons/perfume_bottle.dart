@@ -47,14 +47,14 @@ class PerfumeBottle extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M 5 22 H 11.072', []),
-        dom.path(d: 'M15 5 C 23 4 23.328 12.676 20 14.536', []),
+        dom.path(d: 'M5 22h6.072', []),
+        dom.path(d: 'M15 5c8-1 8.328 7.676 5 9.536', []),
         dom.path(d: 'M15.802 10.308 C 14.776 9.465 14 8.496 14 7', []),
         dom.path(d: 'M2 2h.01', []),
         dom.path(d: 'M2 7h.01', []),
         dom.path(d: 'M5 4.5h.01', []),
         dom.path(
-          d: 'M8.127 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.879 12.879C 6.879 10.879 10 10 10 7',
+          d: 'M8.127 22A8 8 0 0 1 4 15a3 3 0 0 1 .879-2.121C6.879 10.879 10 10 10 7',
           [],
         ),
         dom.circle(cx: '18', cy: '18', r: '4', []),

@@ -60,7 +60,7 @@ class Biohazard extends jaspr.StatelessComponent {
           [],
         ),
         dom.path(d: 'M12 13.9v1.6', []),
-        dom.path(d: 'M13.5 5.4c-1-.2-2-.2-3 0', []),
+        dom.path(d: 'M13.5 5.4q-1.5-.3-3 0', []),
         dom.path(d: 'M17 16.4c.7-.7 1.2-1.6 1.5-2.5', []),
         dom.path(d: 'M5.5 13.9c.3.9.8 1.8 1.5 2.5', []),
       ],

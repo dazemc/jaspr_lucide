@@ -47,9 +47,9 @@ class CheckLine extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M20 4L9 15', []),
-        dom.path(d: 'M21 19L3 19', []),
-        dom.path(d: 'M9 15L4 10', []),
+        dom.path(d: 'M20 4 9 15', []),
+        dom.path(d: 'M21 19H3', []),
+        dom.path(d: 'm9 15-5-5', []),
       ],
     );
   }
