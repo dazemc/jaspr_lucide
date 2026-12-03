@@ -49,8 +49,8 @@ class Balcony extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M12 8v14', []),
         dom.path(d: 'M16 15v7', []),
-        dom.path(d: 'M18 15V8A6 6 0 006 8h12', []),
-        dom.path(d: 'M20 15v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5', []),
+        dom.path(d: 'M18 15V8A6 6 0 0 0 6 8h12', []),
+        dom.path(d: 'M20 15v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5', []),
         dom.path(d: 'M3 15h18', []),
         dom.path(d: 'M6 8v7', []),
         dom.path(d: 'M8 15v7', []),

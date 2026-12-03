@@ -47,7 +47,7 @@ class CircleLetterS extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9', []),
+        dom.path(d: 'M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9', []),
         dom.circle(cx: '12', cy: '12', r: '10', []),
       ],
     );

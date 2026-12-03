@@ -47,7 +47,7 @@ class SquareLetterS extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9', []),
+        dom.path(d: 'M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9', []),
         dom.rect(x: '3', y: '3', width: '18', height: '18', rx: '2', []),
       ],
     );

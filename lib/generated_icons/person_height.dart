@@ -48,7 +48,7 @@ class PersonHeight extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'm11 21-.578-1.734A26.6 26.6 0 008 14a26.6 26.6 0 00-2.422 5.266L5 21',
+          d: 'm11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21',
           [],
         ),
         dom.path(d: 'M21 12h-4', []),

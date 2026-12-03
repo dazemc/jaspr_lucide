@@ -48,7 +48,7 @@ class ClockArrowLeft extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12 6v6l2.229 1.114', []),
-        dom.path(d: 'M13.265 21.92a10 10 0 118.565-8.073', []),
+        dom.path(d: 'M13.265 21.92a10 10 0 1 1 8.565-8.073', []),
         dom.path(d: 'M15 18h6', []),
         dom.path(d: 'm18 15-3 3 3 3', []),
       ],

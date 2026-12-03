@@ -48,10 +48,10 @@ class FaceAngry extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M15 12v-1.584', []),
-        dom.path(d: 'M17 10a5 5 0 00-3 1', []),
-        dom.path(d: 'M7 10a5 5 0 013 1', []),
+        dom.path(d: 'M17 10a5 5 0 0 0-3 1', []),
+        dom.path(d: 'M7 10a5 5 0 0 1 3 1', []),
         dom.path(d: 'M9 12v-1.584', []),
-        dom.path(d: 'M9 17a5 5 0 016.001 0', []),
+        dom.path(d: 'M9 17a5 5 0 0 1 6.001 0', []),
         dom.circle(cx: '12', cy: '12', r: '10', []),
       ],
     );

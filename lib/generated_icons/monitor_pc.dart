@@ -47,7 +47,7 @@ class MonitorPc extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6', []),
+        dom.path(d: 'M10 15H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6', []),
         dom.path(d: 'M10 19H5', []),
         dom.path(d: 'M14 11h8', []),
         dom.path(d: 'M14 7h8', []),

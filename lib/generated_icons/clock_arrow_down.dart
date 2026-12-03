@@ -50,7 +50,7 @@ class ClockArrowDown extends jaspr.StatelessComponent {
         dom.path(d: 'M12 6v6l2.422 1.211', []),
         dom.path(d: 'm18 21-3-3', []),
         dom.path(d: 'm21 18-3 3v-6', []),
-        dom.path(d: 'M21.83 13.849a10 10 0 10-8.565 8.073', []),
+        dom.path(d: 'M21.83 13.849a10 10 0 1 0-8.565 8.073', []),
       ],
     );
   }

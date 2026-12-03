@@ -48,8 +48,8 @@ class UserRoundClock extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M17 15.5v1.7l1 .625', []),
-        dom.path(d: 'M2 21a8 8 0 016.898-7.924', []),
-        dom.path(d: 'M8.987 12.897a5 5 0 116.008-4.673', []),
+        dom.path(d: 'M2 21a8 8 0 0 1 6.898-7.924', []),
+        dom.path(d: 'M8.987 12.897a5 5 0 1 1 6.008-4.673', []),
         dom.circle(cx: '17', cy: '17', r: '5', []),
       ],
     );

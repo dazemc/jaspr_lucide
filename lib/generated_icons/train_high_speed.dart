@@ -48,7 +48,7 @@ class TrainHighSpeed extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M2 21h20', []),
-        dom.path(d: 'M2 3c4 0 11 0 18 7 2 2 4 7 -2 7 H2', []),
+        dom.path(d: 'M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2', []),
         dom.path(d: 'M2 9h3a1 1 0 0 1 0 4H2', []),
         dom.path(d: 'M9 4c0 4 3 7 11 7', []),
       ],

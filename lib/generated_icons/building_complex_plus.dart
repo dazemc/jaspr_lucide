@@ -48,13 +48,13 @@ class BuildingComplexPlus extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M10 12h4', []),
-        dom.path(d: 'M10 21v-3a2 2 0 013.05-1.702', []),
+        dom.path(d: 'M10 21v-3a2 2 0 0 1 3.05-1.702', []),
         dom.path(d: 'M10 8h4', []),
         dom.path(d: 'M16 19h6', []),
-        dom.path(d: 'M18 7h2a2 2 0 012 2v4.355', []),
+        dom.path(d: 'M18 7h2a2 2 0 0 1 2 2v4.355', []),
         dom.path(d: 'M19 16v6', []),
-        dom.path(d: 'M6 10H4a2 2 0 00-2 2v7a2 2 0 002 2h8.535', []),
-        dom.path(d: 'M6 21V5a2 2 0 012-2h8a2 2 0 012 2v7.126', []),
+        dom.path(d: 'M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8.535', []),
+        dom.path(d: 'M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7.126', []),
       ],
     );
   }

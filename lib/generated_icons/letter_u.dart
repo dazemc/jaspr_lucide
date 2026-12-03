@@ -46,7 +46,7 @@ class LetterU extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M6 4v10a6 6 0 0012 0V4', [])],
+      [dom.path(d: 'M6 4v10a6 6 0 0 0 12 0V4', [])],
     );
   }
 }

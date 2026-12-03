@@ -49,7 +49,7 @@ class PersonEllipse extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M12 7v5.077', []),
         dom.path(
-          d: 'm14 18-.097-.679A13.6 13.6 0 0012 12.077a13.6 13.6 0 00-1.903 5.244L10 18',
+          d: 'm14 18-.097-.679A13.6 13.6 0 0 0 12 12.077a13.6 13.6 0 0 0-1.903 5.244L10 18',
           [],
         ),
         dom.path(

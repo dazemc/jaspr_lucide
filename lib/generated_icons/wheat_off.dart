@@ -67,7 +67,7 @@ class WheatOff extends jaspr.StatelessComponent {
           [],
         ),
         dom.path(
-          d: 'm16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98',
+          d: 'm16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 1.97-.98',
           [],
         ),
         dom.path(

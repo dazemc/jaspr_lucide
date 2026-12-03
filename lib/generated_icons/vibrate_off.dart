@@ -47,8 +47,8 @@ class VibrateOff extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M10.657 5H14a2 2 0 012 2v3.343', []),
-        dom.path(d: 'M16 16v1a2 2 0 01-2 2h-4a2 2 0 01-2-2V8', []),
+        dom.path(d: 'M10.657 5H14a2 2 0 0 1 2 2v3.343', []),
+        dom.path(d: 'M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8', []),
         dom.path(d: 'm2 2 20 20', []),
         dom.path(d: 'm2 8 2 2-2 2 2 2-2 2', []),
         dom.path(d: 'm22 8-2 2 2 2-2 2 2 2', []),

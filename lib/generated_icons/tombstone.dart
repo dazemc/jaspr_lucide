@@ -48,7 +48,7 @@ class Tombstone extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M11 10h2', []),
-        dom.path(d: 'M19 21V10a7 7 0 00-14 0v11', []),
+        dom.path(d: 'M19 21V10a7 7 0 0 0-14 0v11', []),
         dom.path(d: 'M2 21h20', []),
         dom.path(d: 'M9 14h6', []),
       ],

@@ -61,7 +61,7 @@ class CpuAi extends jaspr.StatelessComponent {
         dom.path(d: 'M7 20v2', []),
         dom.path(d: 'M7 2v2', []),
         dom.path(d: 'M8 13h4', []),
-        dom.path(d: 'M8 15v-4a2 2 0 014 0v4', []),
+        dom.path(d: 'M8 15v-4a2 2 0 0 1 4 0v4', []),
         dom.rect(x: '4', y: '4', width: '16', height: '16', rx: '2', []),
       ],
     );

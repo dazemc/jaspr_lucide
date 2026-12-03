@@ -47,9 +47,9 @@ class PersonSitting extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M13 18h-2.959a3 3 0 01-2.959-2.507L6 9', []),
+        dom.path(d: 'M13 18h-2.959a3 3 0 0 1-2.959-2.507L6 9', []),
         dom.path(
-          d: 'M17 21v-6a1 1 0 00-1-1h-4.153a1 1 0 01-.986-.836L10 8',
+          d: 'M17 21v-6a1 1 0 0 0-1-1h-4.153a1 1 0 0 1-.986-.836L10 8',
           [],
         ),
         dom.circle(cx: '10', cy: '4', r: '1', fill: dom.Color.currentColor, []),

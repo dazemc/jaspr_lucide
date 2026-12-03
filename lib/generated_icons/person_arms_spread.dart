@@ -49,7 +49,7 @@ class PersonArmsSpread extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M12 8v6', []),
         dom.path(
-          d: 'm16 21-.59-1.27A32.6 32.6 0 0012 14a32.6 32.6 0 00-3.41 5.73L8 21',
+          d: 'm16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21',
           [],
         ),
         dom.path(d: 'M5 6s3.5 2 7 2 7-2 7-2', []),

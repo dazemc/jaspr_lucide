@@ -47,9 +47,9 @@ class FileOutput extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M14 2v5a1 1 0 001 1h5', []),
+        dom.path(d: 'M14 2v5a1 1 0 0 0 1 1h5', []),
         dom.path(
-          d: 'M4 9.344V4a2 2 0 012-2h8a2.4 2.4 0 011.706.706l3.588 3.588A2.4 2.4 0 0120 8v12a2 2 0 01-2 2H6a2 2 0 01-1.821-1.172',
+          d: 'M4 9.344V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-1.821-1.172',
           [],
         ),
         dom.path(d: 'm7 12-3 3', []),

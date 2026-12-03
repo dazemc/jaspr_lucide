@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class SquareSplitHorizontal extends jaspr.StatelessComponent {
+class GridLinesVertical extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class SquareSplitHorizontal extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  SquareSplitHorizontal({
+  GridLinesVertical({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -46,11 +46,7 @@ class SquareSplitHorizontal extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [
-        dom.path(d: 'M12 2v20', []),
-        dom.path(d: 'M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3', []),
-        dom.path(d: 'M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3', []),
-      ],
+      [dom.path(d: 'M9 3v18', []), dom.path(d: 'M15 3v18', [])],
     );
   }
 }

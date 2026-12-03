@@ -49,7 +49,7 @@ class RobotVacuum extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M11 17h2', []),
         dom.path(d: 'M12 12h.01', []),
-        dom.path(d: 'M17 12a5 5 0 00-10 0', []),
+        dom.path(d: 'M17 12a5 5 0 0 0-10 0', []),
         dom.path(d: 'M19 2v2.8', []),
         dom.path(d: 'M2 5h2.8', []),
         dom.path(d: 'M22 5h-2.8', []),

@@ -48,10 +48,10 @@ class HouseArrowRight extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'M12.353 21H5a2 2 0 01-2-2v-9a2 2 0 01.709-1.528l7-6a2 2 0 012.582 0l7 6A2 2 0 0121 10v2.344',
+          d: 'M12.353 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v2.344',
           [],
         ),
-        dom.path(d: 'M14.87 12.508A1 1 0 0014 12h-4a1 1 0 00-1 1v8', []),
+        dom.path(d: 'M14.87 12.508A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8', []),
         dom.path(d: 'm17.999 21 3-3h-6', []),
         dom.path(d: 'm20.999 18-3-3', []),
       ],

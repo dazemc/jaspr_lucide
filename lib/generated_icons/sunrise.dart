@@ -48,7 +48,7 @@ class Sunrise extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12 3v6', []),
-        dom.path(d: 'M16 17a4 4 0 00-8 0', []),
+        dom.path(d: 'M16 17a4 4 0 0 0-8 0', []),
         dom.path(d: 'm19.07 9.93-1.41 1.41', []),
         dom.path(d: 'M2 17h2', []),
         dom.path(d: 'M20 17h2', []),

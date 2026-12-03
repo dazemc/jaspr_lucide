@@ -47,8 +47,14 @@ class DiagramFlowVertical extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M12 8.5a3.5 3.5 0 003.5 3.5 3.5 3.5 0 013.5 3.5v.5', []),
-        dom.path(d: 'M12 8v.5A3.5 3.5 0 018.5 12 3.5 3.5 0 005 15.5v.5', []),
+        dom.path(
+          d: 'M12 8.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 1 3.5 3.5v.5',
+          [],
+        ),
+        dom.path(
+          d: 'M12 8v.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 0 5 15.5v.5',
+          [],
+        ),
         dom.rect(x: '16', y: '16', width: '6', height: '6', rx: '1', []),
         dom.rect(x: '2', y: '16', width: '6', height: '6', rx: '1', []),
         dom.rect(x: '9', y: '2', width: '6', height: '6', rx: '1', []),

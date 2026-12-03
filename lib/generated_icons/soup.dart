@@ -57,7 +57,7 @@ class Soup extends jaspr.StatelessComponent {
         ),
         dom.path(d: 'M19.5 12 22 6', []),
         dom.path(
-          d: 'M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z',
+          d: 'M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z',
           [],
         ),
         dom.path(

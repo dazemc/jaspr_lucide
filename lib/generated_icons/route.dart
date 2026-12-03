@@ -47,7 +47,7 @@ class Route extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H15', []),
+        dom.path(d: 'M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15', []),
         dom.circle(cx: '18', cy: '19', r: '3', []),
         dom.circle(cx: '6', cy: '5', r: '3', []),
       ],

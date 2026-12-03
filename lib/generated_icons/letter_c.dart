@@ -46,7 +46,7 @@ class LetterC extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M19 6.708a8 8 0 100 10.584', [])],
+      [dom.path(d: 'M19 6.708a8 8 0 1 0 0 10.584', [])],
     );
   }
 }

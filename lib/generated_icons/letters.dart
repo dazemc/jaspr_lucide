@@ -48,12 +48,12 @@ class Letters extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M15 8H9', []),
-        dom.path(d: 'M21 15.354a4 4 0 100 5.292', []),
+        dom.path(d: 'M21 15.354a4 4 0 1 0 0 5.292', []),
         dom.path(
-          d: 'M3 18h4a2 2 0 010 4H3.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H6a2 2 0 010 4',
+          d: 'M3 18h4a2 2 0 0 1 0 4H3.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H6a2 2 0 0 1 0 4',
           [],
         ),
-        dom.path(d: 'm8 10 3.453-7.648a.6.6 0 011.094 0L16 10', []),
+        dom.path(d: 'm8 10 3.453-7.648a.6.6 0 0 1 1.094 0L16 10', []),
       ],
     );
   }

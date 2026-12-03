@@ -48,7 +48,7 @@ class DollarSign extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12 3v18', []),
-        dom.path(d: 'M17 5H9.5a1 1 0 000 7h5a1 1 0 010 7H6', []),
+        dom.path(d: 'M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6', []),
       ],
     );
   }

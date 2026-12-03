@@ -52,7 +52,7 @@ class Piano extends jaspr.StatelessComponent {
         dom.path(d: 'M18 13v4', []),
         dom.path(d: 'M2 13h20', []),
         dom.path(
-          d: 'M22 11.5A3.5 3.5 0 0018.5 8a3.52 3.52 0 01-3.173-2A7 7 0 002 9v10a2 2 0 002 2h16a2 2 0 002-2z',
+          d: 'M22 11.5A3.5 3.5 0 0 0 18.5 8a3.52 3.52 0 0 1-3.173-2A7 7 0 0 0 2 9v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z',
           [],
         ),
         dom.path(d: 'M6 13v4', []),

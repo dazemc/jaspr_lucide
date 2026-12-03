@@ -48,9 +48,9 @@ class StrokeLineJoinMiter extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M11 21v-2.002', []),
-        dom.path(d: 'M3 3h16a2 2 0 012 2v16', []),
+        dom.path(d: 'M3 3h16a2 2 0 0 1 2 2v16', []),
         dom.path(d: 'M5 13H3', []),
-        dom.path(d: 'M9 13h1a1 1 0 011 1v1', []),
+        dom.path(d: 'M9 13h1a1 1 0 0 1 1 1v1', []),
       ],
     );
   }

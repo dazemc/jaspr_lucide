@@ -47,12 +47,12 @@ class CircleFadingCheck extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M12 2a10 10 0 017.38 16.75', []),
+        dom.path(d: 'M12 2a10 10 0 0 1 7.38 16.75', []),
         dom.path(d: 'm16 9-5.5 5.5L8 12', []),
-        dom.path(d: 'M2.5 8.875a10 10 0 00-.5 3', []),
-        dom.path(d: 'M2.83 16a10 10 0 002.43 3.4', []),
-        dom.path(d: 'M4.636 5.235a10 10 0 01.891-.857', []),
-        dom.path(d: 'M8.644 21.42a10 10 0 007.631-.38', []),
+        dom.path(d: 'M2.5 8.875a10 10 0 0 0-.5 3', []),
+        dom.path(d: 'M2.83 16a10 10 0 0 0 2.43 3.4', []),
+        dom.path(d: 'M4.636 5.235a10 10 0 0 1 .891-.857', []),
+        dom.path(d: 'M8.644 21.42a10 10 0 0 0 7.631-.38', []),
       ],
     );
   }

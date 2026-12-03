@@ -46,7 +46,7 @@ class LetterV extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'm6 4 5.765 15.835a.25.25 0 00.47 0L18 4', [])],
+      [dom.path(d: 'm6 4 5.765 15.835a.25.25 0 0 0 .47 0L18 4', [])],
     );
   }
 }

@@ -48,7 +48,7 @@ class DoorClosedPackage extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M18 13v3', []),
-        dom.path(d: 'M19 9V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16', []),
+        dom.path(d: 'M19 9V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16', []),
         dom.path(d: 'M2 21h8', []),
         dom.path(d: 'M9 12h.01', []),
         dom.rect(x: '14', y: '13', width: '8', height: '8', rx: '1', []),

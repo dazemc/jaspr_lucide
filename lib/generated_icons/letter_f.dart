@@ -46,7 +46,7 @@ class LetterF extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'M6 12h8', []), dom.path(d: 'M6 20V5a1 1 0 011-1h11', [])],
+      [dom.path(d: 'M6 12h8', []), dom.path(d: 'M6 20V5a1 1 0 0 1 1-1h11', [])],
     );
   }
 }

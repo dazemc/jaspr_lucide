@@ -49,7 +49,7 @@ class UserRoundExclamationPoint extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M19.99 13v4', []),
         dom.path(d: 'M19.99 21H20', []),
-        dom.path(d: 'M4 21a8 8 0 0111.99-6.934', []),
+        dom.path(d: 'M4 21a8 8 0 0 1 11.99-6.934', []),
         dom.circle(cx: '12', cy: '8', r: '5', []),
       ],
     );

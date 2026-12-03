@@ -48,7 +48,7 @@ class CanSoda extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'm17 22 1.664-2.496a2 2 0 00.336-1.11V5.606a2 2 0 00-.336-1.11L17 2',
+          d: 'm17 22 1.664-2.496a2 2 0 0 0 .336-1.11V5.606a2 2 0 0 0-.336-1.11L17 2',
           [],
         ),
         dom.path(d: 'M18 22H6', []),
@@ -56,7 +56,7 @@ class CanSoda extends jaspr.StatelessComponent {
         dom.path(d: 'M5 17h14', []),
         dom.path(d: 'M5 7h14', []),
         dom.path(
-          d: 'm7 22-1.664-2.496A2 2 0 015 18.394V5.606a2 2 0 01.336-1.11L7 2',
+          d: 'm7 22-1.664-2.496A2 2 0 0 1 5 18.394V5.606a2 2 0 0 1 .336-1.11L7 2',
           [],
         ),
       ],

@@ -47,7 +47,7 @@ class UserExclamationPoint extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M15 15H9a4 4 0 00-4 4v2', []),
+        dom.path(d: 'M15 15H9a4 4 0 0 0-4 4v2', []),
         dom.path(d: 'M18.988 13v4', []),
         dom.path(d: 'M18.988 21h.01', []),
         dom.circle(cx: '12', cy: '7', r: '4', []),

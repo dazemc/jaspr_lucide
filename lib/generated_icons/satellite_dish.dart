@@ -47,12 +47,12 @@ class SatelliteDish extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M18 12a6 6 0 00-6-6', []),
+        dom.path(d: 'M18 12a6 6 0 0 0-6-6', []),
         dom.path(
-          d: 'M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183',
+          d: 'M2.824 10.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183',
           [],
         ),
-        dom.path(d: 'M22 12A10 10 0 0012 2', []),
+        dom.path(d: 'M22 12A10 10 0 0 0 12 2', []),
         dom.path(d: 'm9 15 4-4', []),
       ],
     );

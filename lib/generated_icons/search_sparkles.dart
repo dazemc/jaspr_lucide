@@ -49,7 +49,7 @@ class SearchSparkles extends jaspr.StatelessComponent {
       [
         dom.path(d: 'M14 3h2', []),
         dom.path(d: 'M15 2v2', []),
-        dom.path(d: 'M18.419 14A8 8 0 1110 3.062', []),
+        dom.path(d: 'M18.419 14A8 8 0 1 1 10 3.062', []),
         dom.path(d: 'M19 6v4', []),
         dom.path(d: 'm21 21-4.34-4.34', []),
         dom.path(d: 'M21 8h-4', []),

@@ -48,7 +48,10 @@ class CloudDownload extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12 21v-8', []),
-        dom.path(d: 'M5 16.748A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742', []),
+        dom.path(
+          d: 'M5 16.748A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742',
+          [],
+        ),
         dom.path(d: 'm9 18 3 3 3-3', []),
       ],
     );

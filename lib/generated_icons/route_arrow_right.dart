@@ -48,7 +48,7 @@ class RouteArrowRight extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'm18 22 3-3-3-3', []),
-        dom.path(d: 'M9 5h8.5a1 1 0 010 7h-11a1 1 0 000 7H21', []),
+        dom.path(d: 'M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H21', []),
         dom.circle(cx: '6', cy: '5', r: '3', []),
       ],
     );

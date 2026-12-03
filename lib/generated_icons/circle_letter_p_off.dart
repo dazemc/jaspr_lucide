@@ -47,11 +47,11 @@ class CircleLetterPOff extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9', []),
-        dom.path(d: 'M15.652 21.31A10 10 0 012.691 8.348', []),
+        dom.path(d: 'M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9', []),
+        dom.path(d: 'M15.652 21.31A10 10 0 0 1 2.691 8.348', []),
         dom.path(d: 'M22 22 2 2', []),
         dom.path(
-          d: 'M4.929 4.929a10 10 0 0116.729 4.483 10 10 0 01-2.588 9.658',
+          d: 'M4.929 4.929a10 10 0 0 1 16.729 4.483 10 10 0 0 1-2.588 9.658',
           [],
         ),
         dom.path(d: 'M9 14.657V16', []),

@@ -47,14 +47,14 @@ class Dome extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M10 21v-3a2 2 0 014 0v3', []),
+        dom.path(d: 'M10 21v-3a2 2 0 0 1 4 0v3', []),
         dom.path(d: 'M12 2v2', []),
         dom.path(d: 'M18 12v9', []),
         dom.path(
-          d: 'M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a1 1 0 011-1h18a1 1 0 011 1z',
+          d: 'M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z',
           [],
         ),
-        dom.path(d: 'M4 12a8 8 0 0116 0', []),
+        dom.path(d: 'M4 12a8 8 0 0 1 16 0', []),
         dom.path(d: 'M6 12v9', []),
       ],
     );

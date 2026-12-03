@@ -47,9 +47,9 @@ class UserGroup extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M17 21v-1a2 2 0 00-2-2H9a2 2 0 00-2 2v1', []),
-        dom.path(d: 'M19 10h1a2 2 0 012 2v1', []),
-        dom.path(d: 'M5 10H4a2 2 0 00-2 2v1', []),
+        dom.path(d: 'M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1', []),
+        dom.path(d: 'M19 10h1a2 2 0 0 1 2 2v1', []),
+        dom.path(d: 'M5 10H4a2 2 0 0 0-2 2v1', []),
         dom.circle(cx: '12', cy: '11', r: '3', []),
         dom.circle(cx: '18', cy: '4', r: '2', []),
         dom.circle(cx: '6', cy: '4', r: '2', []),

@@ -47,10 +47,10 @@ class PersonWheelchair extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M5 13a5 5 0 008 6', []),
+        dom.path(d: 'M5 13a5 5 0 0 0 8 6', []),
         dom.path(d: 'M9 11h4', []),
         dom.path(
-          d: 'M9 8v6a1 1 0 001 1h5.256a1 1 0 01.958.713l1.072 3.574a1 1 0 00.958.713H19',
+          d: 'M9 8v6a1 1 0 0 0 1 1h5.256a1 1 0 0 1 .958.713l1.072 3.574a1 1 0 0 0 .958.713H19',
           [],
         ),
         dom.circle(cx: '9', cy: '4', r: '1', fill: dom.Color.currentColor, []),

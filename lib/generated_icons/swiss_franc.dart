@@ -48,7 +48,7 @@ class SwissFranc extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M10 10h7', []),
-        dom.path(d: 'M10 20V5a1 1 0 011-1h7', []),
+        dom.path(d: 'M10 20V5a1 1 0 0 1 1-1h7', []),
         dom.path(d: 'M6 16h9', []),
       ],
     );

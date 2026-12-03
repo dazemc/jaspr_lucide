@@ -49,7 +49,7 @@ class BeachBall extends jaspr.StatelessComponent {
       [
         dom.circle(cx: '12', cy: '12', r: '10', []),
         dom.path(
-          d: 'M19.07 4.93A10 4 135 004.93 19.07 10 4 135 0019.07 4.93',
+          d: 'M19.07 4.93A10 4 135 0 0 4.93 19.07 10 4 135 0 0 19.07 4.93',
           [],
         ),
       ],

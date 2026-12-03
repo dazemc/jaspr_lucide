@@ -49,10 +49,10 @@ class SprayCan extends jaspr.StatelessComponent {
       [
         dom.path(d: 'm12 19 8-3', []),
         dom.path(d: 'M14 6h-2', []),
-        dom.path(d: 'M18 8.172V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v3.172', []),
+        dom.path(d: 'M18 8.172V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.172', []),
         dom.path(d: 'm20 11-8 3', []),
         dom.path(
-          d: 'M20 20a2 2 0 01-2 2h-4a2 2 0 01-2-2v-9a3 3 0 013-3h2a3 3 0 013 3z',
+          d: 'M20 20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3z',
           [],
         ),
         dom.path(d: 'M4 10h.01', []),

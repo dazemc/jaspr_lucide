@@ -47,7 +47,7 @@ class IdCard extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M13 19a4 4 0 00-8 0', []),
+        dom.path(d: 'M13 19a4 4 0 0 0-8 0', []),
         dom.path(d: 'M16 10h2', []),
         dom.path(d: 'M16 14h2', []),
         dom.circle(cx: '9', cy: '12', r: '3', []),

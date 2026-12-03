@@ -50,7 +50,7 @@ class MailClock extends jaspr.StatelessComponent {
         dom.path(d: 'M17 15.5v1.7l1 .625', []),
         dom.path(d: 'm22 7-2.244 1.43', []),
         dom.path(
-          d: 'M22 9.516V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h4.512',
+          d: 'M22 9.516V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.512',
           [],
         ),
         dom.path(d: 'M9.62 11.848 2 7', []),

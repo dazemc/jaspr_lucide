@@ -48,7 +48,7 @@ class Columns3Cog extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6',
+          d: 'M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6',
           [],
         ),
         dom.path(d: 'm14.305 19.53.923-.382', []),

@@ -48,7 +48,7 @@ class Lens extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M15.725 7.296h.01', []),
-        dom.path(d: 'M6 12a6 6 0 016-6', []),
+        dom.path(d: 'M6 12a6 6 0 0 1 6-6', []),
         dom.circle(cx: '12', cy: '12', r: '10', []),
       ],
     );

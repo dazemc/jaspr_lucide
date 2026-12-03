@@ -50,7 +50,7 @@ class SquareArrowLeftEnter extends jaspr.StatelessComponent {
         dom.path(d: 'm15 8-4 4 4 4', []),
         dom.path(d: 'M21 12H11', []),
         dom.path(
-          d: 'M21 16v3a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v3',
+          d: 'M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3',
           [],
         ),
       ],

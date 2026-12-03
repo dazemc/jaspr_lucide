@@ -51,7 +51,7 @@ class CalendarChevronsRight extends jaspr.StatelessComponent {
         dom.path(d: 'M16 2v3', []),
         dom.path(d: 'm19 21 3-3-3-3', []),
         dom.path(
-          d: 'M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h4',
+          d: 'M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4',
           [],
         ),
         dom.path(d: 'M3 9h18', []),

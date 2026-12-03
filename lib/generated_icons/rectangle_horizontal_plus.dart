@@ -47,8 +47,8 @@ class RectangleHorizontalPlus extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M 12 9 L 12 15', []),
-        dom.path(d: 'M 9 12 L 15 12', []),
+        dom.path(d: 'M12 9v6', []),
+        dom.path(d: 'M9 12h6', []),
         dom.rect(x: '2', y: '5', width: '20', height: '14', rx: '2', []),
       ],
     );

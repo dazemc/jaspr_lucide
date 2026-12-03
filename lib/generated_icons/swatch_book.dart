@@ -52,7 +52,7 @@ class SwatchBook extends jaspr.StatelessComponent {
           [],
         ),
         dom.path(d: 'M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7', []),
-        dom.path(d: 'M 7 17h.01', []),
+        dom.path(d: 'M7 17h.01', []),
         dom.path(
           d: 'm11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8',
           [],

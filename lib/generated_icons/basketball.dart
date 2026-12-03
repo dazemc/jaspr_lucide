@@ -48,8 +48,8 @@ class Basketball extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M19 4.9 5 19.1', []),
-        dom.path(d: 'M2 12A10 10 0 0012 2', []),
-        dom.path(d: 'M22 12a10 10 0 00-10 10', []),
+        dom.path(d: 'M2 12A10 10 0 0 0 12 2', []),
+        dom.path(d: 'M22 12a10 10 0 0 0-10 10', []),
         dom.path(d: 'm5 4.9 14 14.2', []),
         dom.circle(cx: '12', cy: '12', r: '10', []),
       ],

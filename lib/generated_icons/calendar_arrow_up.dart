@@ -51,7 +51,7 @@ class CalendarArrowUp extends jaspr.StatelessComponent {
         dom.path(d: 'M16 2v3', []),
         dom.path(d: 'M18 21v-6', []),
         dom.path(
-          d: 'M21 12.343V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7',
+          d: 'M21 12.343V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7',
           [],
         ),
         dom.path(d: 'M3 9h18', []),

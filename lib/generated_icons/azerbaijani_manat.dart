@@ -48,7 +48,7 @@ class AzerbaijaniManat extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M12 4v16', []),
-        dom.path(d: 'M18 20v-8a6 6 0 00-12 0v8', []),
+        dom.path(d: 'M18 20v-8a6 6 0 0 0-12 0v8', []),
       ],
     );
   }

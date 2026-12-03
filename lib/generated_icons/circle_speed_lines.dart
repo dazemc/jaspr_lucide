@@ -48,8 +48,8 @@ class CircleSpeedLines extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M6 12H2', []),
-        dom.path(d: 'M7.338 17 L4 17', []),
-        dom.path(d: 'M7.338 7 L3.5 7', []),
+        dom.path(d: 'M7.338 17H4', []),
+        dom.path(d: 'M7.338 7H3.5', []),
         dom.circle(cx: '16', cy: '12', r: '6', []),
       ],
     );

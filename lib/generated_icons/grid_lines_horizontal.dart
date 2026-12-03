@@ -4,7 +4,7 @@ import 'dart:core' as core;
 import 'package:jaspr/jaspr.dart' as jaspr;
 import 'package:jaspr/dom.dart' as dom;
 
-class Navigation2Off extends jaspr.StatelessComponent {
+class GridLinesHorizontal extends jaspr.StatelessComponent {
   final dom.Unit? width;
   final dom.Unit? height;
   final core.String? viewBox;
@@ -14,7 +14,7 @@ class Navigation2Off extends jaspr.StatelessComponent {
   final dom.Styles? styles;
   final core.Map<core.String, jaspr.EventCallback>? events;
 
-  Navigation2Off({
+  GridLinesHorizontal({
     this.width = const dom.Unit.pixels(24),
     this.height = const dom.Unit.pixels(24),
     this.viewBox = '0 0 24 24',
@@ -46,11 +46,7 @@ class Navigation2Off extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [
-        dom.path(d: 'M9.31 9.31 5 21l7-4 7 4-1.17-3.17', []),
-        dom.path(d: 'M14.53 8.88 12 2l-1.17 3.17', []),
-        dom.line(x1: '2', x2: '22', y1: '2', y2: '22', []),
-      ],
+      [dom.path(d: 'M3 9h18', []), dom.path(d: 'M3 15h18', [])],
     );
   }
 }

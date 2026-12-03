@@ -50,7 +50,7 @@ class Elevator extends jaspr.StatelessComponent {
         dom.path(d: 'm18 10 2-2 2 2', []),
         dom.path(d: 'm18 14 2 2 2-2', []),
         dom.path(d: 'M2 19h14', []),
-        dom.path(d: 'M4 19V7a2 2 0 012-2h6a2 2 0 012 2v12', []),
+        dom.path(d: 'M4 19V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12', []),
         dom.path(d: 'M9 5v14', []),
       ],
     );

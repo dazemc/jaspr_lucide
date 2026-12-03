@@ -48,7 +48,7 @@ class RussianRuble extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(d: 'M4 16h6', []),
-        dom.path(d: 'M7 20V5a1 1 0 011-1h6a4 4 0 010 8H4', []),
+        dom.path(d: 'M7 20V5a1 1 0 0 1 1-1h6a4 4 0 0 1 0 8H4', []),
       ],
     );
   }

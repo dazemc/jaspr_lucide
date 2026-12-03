@@ -48,7 +48,7 @@ class LetterZ extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'M6 4h11.5a.5.5 0 01.387.817L6.114 19.183a.5.5 0 00.387.817H18',
+          d: 'M6 4h11.5a.5.5 0 0 1 .387.817L6.114 19.183a.5.5 0 0 0 .387.817H18',
           [],
         ),
       ],

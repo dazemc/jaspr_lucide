@@ -48,13 +48,13 @@ class PersonsHoldingHands extends jaspr.StatelessComponent {
       attributes: {...defaultAttributes, ...?attributes},
       [
         dom.path(
-          d: 'm10 21-.578-1.734A26.6 26.6 0 007 14a26.6 26.6 0 00-2.422 5.266L4 21',
+          d: 'm10 21-.578-1.734A26.6 26.6 0 0 0 7 14a26.6 26.6 0 0 0-2.422 5.266L4 21',
           [],
         ),
         dom.path(d: 'M17 8v6', []),
         dom.path(d: 'M2 13s2.415-5 5-5 5 5 5 5 2.415-5 5-5 5 5 5 5', []),
         dom.path(
-          d: 'm20 21-.578-1.734A26.6 26.6 0 0017 14a26.6 26.6 0 00-2.422 5.266L14 21',
+          d: 'm20 21-.578-1.734A26.6 26.6 0 0 0 17 14a26.6 26.6 0 0 0-2.422 5.266L14 21',
           [],
         ),
         dom.path(d: 'M7 8v6', []),
