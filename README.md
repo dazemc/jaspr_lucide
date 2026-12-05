@@ -14,7 +14,7 @@ Add the library to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  jaspr_lucide: ^0.72.0
+  jaspr_lucide: ^0.73.0
   jaspr: ^0.23.0
 ```
 
