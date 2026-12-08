@@ -47,14 +47,17 @@ class CamcorderOff extends jaspr.StatelessComponent {
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
       [
-        dom.path(d: 'M10 10a2 2 0 11-2-2', []),
+        dom.path(d: 'M10 10a2 2 0 1 1-2-2', []),
         dom.path(
-          d: 'M10.002 4.344A6 6 0 0113.659 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.575',
+          d: 'M10.002 4.344A6 6 0 0 1 13.659 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.575',
           [],
         ),
-        dom.path(d: 'M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606', []),
+        dom.path(
+          d: 'M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606',
+          [],
+        ),
         dom.path(d: 'M12 16h4', []),
-        dom.path(d: 'M13.123 13.123a6 6 0 11-8.246-8.246', []),
+        dom.path(d: 'M13.123 13.123a6 6 0 1 1-8.246-8.246', []),
         dom.path(d: 'm2 2 20 20', []),
       ],
     );
