@@ -46,7 +46,12 @@ class Mountain extends jaspr.StatelessComponent {
       id: id,
       events: events,
       attributes: {...defaultAttributes, ...?attributes},
-      [dom.path(d: 'm8 3 4 8 5-5 5 15H2z', [])],
+      [
+        dom.path(
+          d: 'M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z',
+          [],
+        ),
+      ],
     );
   }
 }
