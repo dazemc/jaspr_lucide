@@ -64,6 +64,7 @@ export 'generated_icons/tombstone.dart';
 export 'generated_icons/clipboard_plus.dart';
 export 'generated_icons/pilcrow_left.dart';
 export 'generated_icons/salad.dart';
+export 'generated_icons/leather.dart';
 export 'generated_icons/letter_f.dart';
 export 'generated_icons/drama.dart';
 export 'generated_icons/fish_symbol.dart';

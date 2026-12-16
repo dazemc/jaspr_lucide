@@ -1,0 +1,57 @@
+// GENERATED FILE DO NOT EDIT
+
+import 'dart:core' as core;
+import 'package:jaspr/jaspr.dart' as jaspr;
+import 'package:jaspr/dom.dart' as dom;
+
+class Leather extends jaspr.StatelessComponent {
+  final dom.Unit? width;
+  final dom.Unit? height;
+  final core.String? viewBox;
+  final core.Map<core.String, core.String>? attributes;
+  final core.String? id;
+  final core.String? classes;
+  final dom.Styles? styles;
+  final core.Map<core.String, jaspr.EventCallback>? events;
+
+  Leather({
+    this.width = const dom.Unit.pixels(24),
+    this.height = const dom.Unit.pixels(24),
+    this.viewBox = '0 0 24 24',
+    this.attributes,
+    this.id,
+    this.classes,
+    this.styles,
+    this.events,
+    super.key,
+  });
+
+  @core.override
+  jaspr.Component build(jaspr.BuildContext context) {
+    const defaultAttributes = {
+      'xmlns': 'http://www.w3.org/2000/svg',
+      'fill': 'none',
+      'stroke': 'currentColor',
+      'stroke-width': '2',
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+    };
+    return dom.svg(
+      width: width,
+      height: height,
+      viewBox: viewBox,
+      key: key,
+      classes: classes,
+      styles: styles,
+      id: id,
+      events: events,
+      attributes: {...defaultAttributes, ...?attributes},
+      [
+        dom.path(
+          d: 'M17.924 4.852a3 3 0 0 1-3.756-1.87C13.987 2.46 13.554 2 13.002 2h-2.004c-.552 0-.985.46-1.166.982a3 3 0 0 1-3.755 1.871c-.642-.21-1.463-.082-1.764.522l-.63 1.26c-.246.494-.038 1.087.396 1.427a5 5 0 0 1 0 7.875c-.434.34-.642.934-.396 1.427l.799 1.598c.309.618 1.152.74 1.774.438a4 4 0 0 1 5.584 2.479.17.17 0 0 0 .319 0 4 4 0 0 1 5.586-2.479c.621.303 1.464.181 1.773-.437l.8-1.598c.246-.493.038-1.087-.397-1.427a5 5 0 0 1 0-7.877c.435-.34.643-.934.396-1.428l-.63-1.259c-.301-.603-1.122-.731-1.763-.522',
+          [],
+        ),
+      ],
+    );
+  }
+}
