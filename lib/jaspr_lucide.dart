@@ -1017,6 +1017,7 @@ export 'generated_icons/line_dot_right_horizontal.dart';
 export 'generated_icons/file_pen.dart';
 export 'generated_icons/radiation.dart';
 export 'generated_icons/user_exclamation_point.dart';
+export 'generated_icons/egg_crack.dart';
 export 'generated_icons/circle_euro.dart';
 export 'generated_icons/box.dart';
 export 'generated_icons/fan.dart';
